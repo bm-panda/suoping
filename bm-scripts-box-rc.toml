@@ -1,8 +1,8 @@
 [bmscriptsbox.info]
 id = "7369d129-e1cd-4cae-b226-4e561f130bb8"              
 name = "Windows锁屏"                                    
-desc = "Windows锁屏bat脚本,通过不忙脚本盒子的右键、快捷键、定时任务，实现快速锁屏、定时锁屏"                                  
-version = "0.1.0"                                        
+desc = "Windows快速锁屏脚本,搭配不忙脚本盒子可实现定时锁屏"                                  
+version = "1.0.0"                                        
 
 [bmscriptsbox.runtime]
 language = "bat"
