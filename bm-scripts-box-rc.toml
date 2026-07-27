@@ -2,7 +2,8 @@
 id = "7369d129-e1cd-4cae-b226-4e561f130bb8"              
 name = "Windows锁屏"                                    
 desc = "Windows快速锁屏脚本,搭配不忙脚本盒子可实现定时锁屏"                                  
-version = "1.0.0"                                        
+version = "1.0.0" 
+icon = 'suoping.png'                                       
 
 [bmscriptsbox.runtime]
 language = "bat"
