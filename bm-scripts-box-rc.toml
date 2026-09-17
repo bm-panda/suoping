@@ -1,8 +1,8 @@
 [bmscriptsbox.info]
 id = "7369d129-e1cd-4cae-b226-4e561f130bb8"              
 name = "Windows锁屏"                                    
-desc = "Windows快速锁屏脚本,搭配不忙脚本盒子可实现定时锁屏"                                  
-version = "1.0.0" 
+desc = "Windows快速锁屏脚本,搭配不忙脚本盒子可实现快捷键、定时锁屏"                                  
+version = "1.1.0" 
 icon = 'suoping.png'                                       
 
 [bmscriptsbox.runtime]
@@ -18,7 +18,10 @@ targets = ["background"]
 
 [bmscriptsbox.triggers.shortcut]
 enabled = true
-input_type = ""
+
+
+[bmscriptsbox.schedule]
+enabled = true   
 
 
 
